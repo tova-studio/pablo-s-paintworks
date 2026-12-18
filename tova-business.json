@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-18T23:46:44.834Z",
+  "slug": "pablospaintworks",
+  "name": "Pablo's Paintworks",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Painters & decorators",
+    "niche": "painters & decorators",
+    "group": "Trades & construction"
+  },
+  "contact": {
+    "phone": "+6433386280",
+    "email": "info@pablospaintworks.co.nz",
+    "address": "89 Harman St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/104252961889816"
+  },
+  "about": {
+    "tagline": "Welcome to Pablo’s Paintworks",
+    "services": [
+      "Joinery and Kitchen Paint Effects",
+      "Furniture Spraycoatings",
+      "Kitchen Respray - Repair",
+      "Furniture Restoration",
+      "Paint Effects",
+      "Why customers choose to re-finish"
+    ]
+  },
+  "before": {
+    "url": "https://www.pablospaintworks.co.nz/",
+    "domain": "pablospaintworks.co.nz",
+    "finalUrl": "https://www.pablospaintworks.co.nz/",
+    "title": "Welcome to Pablo’s Paintworks",
+    "pages": 8,
+    "score": 56,
+    "assessedAt": "2026-12-18T11:39:40.837Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/pablo-s-paintworks/",
+    "repoUrl": "https://github.com/tova-studio/pablo-s-paintworks",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-18T23:46:44.835Z"
+  }
+}
